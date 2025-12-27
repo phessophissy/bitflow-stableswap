@@ -45,7 +45,7 @@ The Bitflow Stableswap protocol provides a specialized Automated Market Maker (A
 
 2. Install dependencies:
    ```bash
-   npm install
+   pnpm install
    ```
 
 3. Run tests:
